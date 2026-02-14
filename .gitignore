@@ -1,0 +1,34 @@
+# Logs
+*.log
+
+# Dependency directory
+.claude
+.next
+node_modules
+
+# Trash
+.DS_Store
+.idea
+
+# ESLint caches
+.eslintcache
+
+# Dynamically processed files
+reports
+coverage
+build
+build-server
+i18n
+errorshots
+
+# Mocks
+mocks/development/
+
+# IDE
+.vscode
+.idea
+
+# cursor rules
+.cursorrules
+rules
+node_modules
